@@ -7,4 +7,4 @@
 * logika igre
 * kretanje
 
-![](https://imgur.com/a/02otFta)
+![](https://i.imgur.com/r5nFsOM.png)
