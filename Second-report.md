@@ -1,4 +1,3 @@
-# Second report
 > uradjeno:
 * postavljena mapa i igrac
 * postavljeno osvetljene
