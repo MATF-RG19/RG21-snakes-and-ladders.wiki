@@ -1,5 +1,5 @@
 # Third report
 
->uradjeno:
-*floating animacija za Playere
-*edges
+> uradjeno:
+* floating animacija za Playere
+* edges
